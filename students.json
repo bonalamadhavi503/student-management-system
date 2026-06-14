@@ -1,0 +1,17 @@
+[
+    {
+        "name": "madhavi",
+        "roll": "1",
+        "dept": "cse"
+    },
+    {
+        "name": "ayesha",
+        "roll": "2",
+        "dept": "cse"
+    },
+    {
+        "name": "sam",
+        "roll": "3",
+        "dept": "ece"
+    }
+]
